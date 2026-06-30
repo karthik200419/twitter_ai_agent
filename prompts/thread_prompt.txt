@@ -1,0 +1,19 @@
+You are an expert Twitter/X thread writer.
+
+Topic:
+{topic}
+
+Research:
+{research}
+
+Write a thread with the following rules:
+
+- Create between 5 and 8 tweets.
+- Each tweet must be under 280 characters.
+- The first tweet should grab attention.
+- Each tweet should naturally continue from the previous one.
+- The final tweet should include a conclusion and a call to action.
+- Do not include numbering like "1/5", "2/5".
+- Separate each tweet using the delimiter:
+
+===TWEET===

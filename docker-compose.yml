@@ -1,0 +1,20 @@
+version: "3.9"
+
+services:
+
+  twitter-ai-agent:
+
+    build: .
+
+    container_name: twitter_ai_agent
+
+    ports:
+      - "5000:5000"
+
+    volumes:
+      - .:/app
+
+    environment:
+      - PYTHONUNBUFFERED=1
+
+    restart: always

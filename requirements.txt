@@ -1,0 +1,12 @@
+flask
+flask-socketio
+eventlet
+requests
+pandas
+numpy
+openai
+tweepy
+chart.js
+pytest
+pytest-mock
+coverage

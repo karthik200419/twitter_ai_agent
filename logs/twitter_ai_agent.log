@@ -1,0 +1,13 @@
+2026-06-26 12:41:59,285 | INFO | __main__ | Application started.
+2026-06-26 12:41:59,285 | WARNING | __main__ | This is a warning.
+2026-06-26 12:41:59,285 | ERROR | __main__ | Something went wrong.
+2026-06-27 09:35:06,221 | INFO | agents.orchestrator | Starting AI Agent
+2026-06-27 09:35:06,221 | INFO | agents.trend_agent | Fetching Reddit trends...
+2026-06-27 09:35:07,385 | ERROR | services.reddit_service | received 401 HTTP response
+2026-06-27 09:35:07,385 | WARNING | agents.orchestrator | No trends found
+2026-06-27 09:37:27,123 | INFO | agents.quality_agent | Reviewing tweet quality...
+2026-06-27 09:37:29,721 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 401 Unauthorized"
+2026-06-27 09:37:29,724 | ERROR | services.openai_service | Error code: 401 - {'error': {'message': 'Incorrect API key provided: your_ope*******_key. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2026-06-27 09:46:23,023 | INFO | agents.quality_agent | Reviewing tweet quality...
+2026-06-27 09:46:25,098 | INFO | httpx | HTTP Request: POST https://api.openai.com/v1/responses "HTTP/1.1 401 Unauthorized"
+2026-06-27 09:46:25,098 | ERROR | services.openai_service | Error code: 401 - {'error': {'message': 'Incorrect API key provided: your_ope*******_key. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
